@@ -1,0 +1,28 @@
+:root {
+  --blanc: rgba(255, 255, 255, 1);
+  --buttons: rgba(22, 186, 197, 1);
+  --gris-fosc: rgba(51, 51, 51, 1);
+  --gris-suau: rgba(236, 236, 236, 1);
+  --gris-mitj: rgba(102, 102, 102, 1);
+  --gora-blau: rgba(57, 169, 226, 1);
+  --button-hover: rgba(20, 207, 219, 1);
+  --vermell: rgba(255, 61, 47, 1);
+  --header-4-font-family: "Roboto", Helvetica;
+  --header-4-font-weight: 600;
+  --header-4-font-size: 18px;
+  --header-4-letter-spacing: 0px;
+  --header-4-line-height: normal;
+  --header-4-font-style: normal;
+  --header-3-font-family: "Roboto", Helvetica;
+  --header-3-font-weight: 600;
+  --header-3-font-size: 24px;
+  --header-3-letter-spacing: 0px;
+  --header-3-line-height: normal;
+  --header-3-font-style: normal;
+  --body-font-family: "Open Sans", Helvetica;
+  --body-font-weight: 400;
+  --body-font-size: 16px;
+  --body-letter-spacing: 0px;
+  --body-line-height: normal;
+  --body-font-style: normal;
+}
